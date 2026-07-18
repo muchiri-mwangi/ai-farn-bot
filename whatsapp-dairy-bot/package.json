@@ -1,0 +1,33 @@
+{
+  "name": "whatsapp-dairy-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp AI assistant for dairy cow farmers in Kenya, powered by Grok (xAI) and Twilio WhatsApp API, deployed on Railway.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "twilio": "^5.3.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "keywords": [
+    "whatsapp",
+    "twilio",
+    "grok",
+    "xai",
+    "dairy-farming",
+    "railway",
+    "kenya"
+  ],
+  "license": "MIT"
+}
